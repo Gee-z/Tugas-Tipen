@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ab7c2cfb81f7664bb68c5debfe5b203, type: 3}
+  m_Name: Haru
+  m_EditorClassIdentifier: 
+  entityName: Haru
+  hp: 100
+  dmg: 10
+  controller: {fileID: 9100000, guid: 84d536b0ddc1df74da62a7d18dc1249b, type: 2}
